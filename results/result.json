@@ -1,0 +1,17 @@
+{
+ "name": "semi_u2pl",
+ "group": "SEMISL_A",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not above the supervised-only reference",
+ "metric": "val mIoU (19 classes)",
+ "value": 0.2803,
+ "chance": 0.3158,
+ "first10_loss": 7.10533,
+ "last10_loss": 4.86768,
+ "gpu_h": 0.055,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-21 16:29",
+ "notes": "U2PL (Wang et al. 2022) reduced: EMA teacher, CE on reliable pixels (lowest 80 % entropy), contrastive loss pulling reliable pixel embeddings to their class prototype with unreliable pixels whose candidate classes exclude it as negatives (temperature 0.5); CutMix strong view; 502 labelled / 4525 unlabelled frames; 4000 steps; seed 777"
+}
